@@ -1,1 +1,2 @@
-# HealCommandHytale
+# TemplateModHytale
+TemplateModHytale
